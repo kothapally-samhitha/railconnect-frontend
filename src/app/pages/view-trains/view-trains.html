@@ -1,0 +1,12 @@
+<app-navbar></app-navbar>
+
+<h2>All Trains</h2>
+
+<div *ngIf="trains.length === 0">
+  <p>No trains available.</p>
+</div>
+
+<div *ngFor="let train of trains" class="card">
+  <h3>{{ train.trainName }}</h3>
+  <p>Train Number: {{ train.trainNumber }}</p>
+</div>

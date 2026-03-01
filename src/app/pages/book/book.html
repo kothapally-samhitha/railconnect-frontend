@@ -1,0 +1,17 @@
+<p>book works!</p>
+<h2>Book Ticket</h2>
+
+<p>Train: {{train?.trainName}}</p>
+
+<input type="date" [(ngModel)]="dateOfTravel">
+<br><br>
+
+<input type="text" placeholder="Passenger Name"
+       [(ngModel)]="passengerName">
+<br><br>
+
+<input type="number" placeholder="Passenger Age"
+       [(ngModel)]="passengerAge">
+<br><br>
+
+<button (click)="bookTicket()">Confirm Booking</button>

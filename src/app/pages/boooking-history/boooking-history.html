@@ -1,0 +1,39 @@
+<app-navbar></app-navbar>
+
+<div style="padding: 30px">
+  <h2>My Bookings</h2>
+
+  <!-- Show bookings -->
+  <div *ngIf="bookings && bookings.length > 0; else noBookings">
+
+    <div *ngFor="let booking of bookings"
+         style="border:1px solid #ccc; padding:15px; margin-bottom:15px; border-radius:8px;">
+
+      <h4>
+        Train: {{ booking.train.trainName }}
+        ({{ booking.train.trainNumber }})
+      </h4>
+
+      <p>Date: {{ booking.dateOfTravel }}</p>
+
+      <p>
+        Status:
+        {{ booking.bookingStatus ? 'Confirmed' : 'Cancelled' }}
+      </p>
+
+      <h5>Passengers:</h5>
+      <ul>
+        <li *ngFor="let p of booking.passengers">
+          {{ p.name }} ({{ p.age }}) - Seat: {{ p.seatNumber }}
+        </li>
+      </ul>
+
+    </div>
+
+  </div>
+
+  <!-- Show when empty -->
+  <ng-template #noBookings>
+    <p>No bookings available.</p>
+  </ng-template>
+</div>

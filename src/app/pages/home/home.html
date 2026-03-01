@@ -1,0 +1,25 @@
+<app-navbar></app-navbar>
+
+<div class="home-container">
+  <h1>Welcome to RailConnect 🚆</h1>
+
+  <div class="card-container">
+
+    <div class="card" *ngIf="role === 'ADMIN'" routerLink="/add-train">
+      <h3>Add Train</h3>
+    </div>
+
+    <div class="card" *ngIf="role === 'ADMIN'" routerLink="/view-trains">
+      <h3>Manage Trains</h3>
+    </div>
+
+    <div class="card" *ngIf="role === 'USER'" routerLink="/view-trains">
+      <h3>Search Trains</h3>
+    </div>
+
+    <div class="card" *ngIf="role === 'USER'" routerLink="/booking-history">
+      <h3>My Bookings</h3>
+    </div>
+
+  </div>
+</div>

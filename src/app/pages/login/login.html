@@ -1,0 +1,26 @@
+
+
+<div style="width: 300px; margin: 100px auto; text-align: center;">
+ <h1 style="text-align:center; margin-top:50px;">
+  🚆 Central RailConnect
+</h1>
+
+<h3 style="text-align:center;">Login</h3>
+
+  <input type="text"
+         placeholder="Username"
+         [(ngModel)]="username"
+         style="width: 100%; padding: 8px; margin-bottom: 10px;" />
+
+  <input type="password"
+         placeholder="Password"
+         [(ngModel)]="password"
+         style="width: 100%; padding: 8px; margin-bottom: 10px;" />
+
+  <button (click)="login()"
+          style="width: 100%; padding: 8px; background-color: blue; color: white;">
+    Login
+  </button>
+
+  <p style="color:red; margin-top:10px;">{{ errorMessage }}</p>
+</div>
